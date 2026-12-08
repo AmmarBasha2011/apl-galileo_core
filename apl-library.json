@@ -1,0 +1,20 @@
+{
+  "name": "galileo_core",
+  "package": "galileo-core",
+  "version": "1.0.0",
+  "title": "مكتبة galileo_core — مكتبة galileo_core للغة APL للغة APL",
+  "description": "مكتبة galileo_core للغة APL. كلمات عربية للغة APL تلف حزمة galileo_core.",
+  "entry": "galileo_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "galileo-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "galileo_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-galileo_core"
+}
